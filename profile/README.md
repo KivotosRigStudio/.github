@@ -6,9 +6,9 @@
 
 在《蔚蓝档案》的 3D 舞台上换演员、排动作、调镜头，导出一段自己的小动画。
 
-**[打开网页版](https://8cx4sqbvjjyvlt-kivotos-studio.static.hf.space/kivotos-rig-studio/index.html)**　·　**[Android 下载与风险说明](https://github.com/KivotosRigStudio/android)**　·　[Web 使用指南](https://github.com/KivotosRigStudio/web/blob/main/README.zh-CN.md)
+**[打开网页版](https://kivotosrigstudio.github.io/web/)**　·　**[Android 下载与风险说明](https://github.com/KivotosRigStudio/android)**　·　[Web 使用指南](https://github.com/KivotosRigStudio/web/blob/main/README.zh-CN.md)
 
-[![网页版工作台，左右两侧分别选择角色与调整场景，下方时间轴控制播放](https://raw.githubusercontent.com/KivotosRigStudio/web/main/docs/media/hero-light.png)](https://8cx4sqbvjjyvlt-kivotos-studio.static.hf.space/kivotos-rig-studio/index.html)
+[![网页版工作台，左右两侧分别选择角色与调整场景，下方时间轴控制播放](https://raw.githubusercontent.com/KivotosRigStudio/web/main/docs/media/hero-light.png)](https://kivotosrigstudio.github.io/web/)
 
 <sub>网页版工作台 · 点击预览图直接进入</sub>
 
@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | 适合 | 在浏览器试动作、编排多人结算、做透明动图 | 在手机上预览已下载的国服或日服演出 |
 | 准备 | 支持 WebGL 2 的浏览器和网络连接 | Android 11 及以上、ARM64。读取游戏资源需 [Shizuku](https://github.com/RikkaApps/Shizuku) |
-| 第一步 | [打开工作台](https://8cx4sqbvjjyvlt-kivotos-studio.static.hf.space/kivotos-rig-studio/index.html)，按 `?` 查看图解 | [先读风险说明](https://github.com/KivotosRigStudio/android)，再安装早期测试版 |
+| 第一步 | [打开工作台](https://kivotosrigstudio.github.io/web/)，按 `?` 查看图解 | [先读风险说明](https://github.com/KivotosRigStudio/android)，再安装早期测试版 |
 | 反馈 | [Web Issues](https://github.com/KivotosRigStudio/web/issues) | [Android Issues](https://github.com/KivotosRigStudio/android/issues) |
 
 > [!WARNING]
