@@ -19,7 +19,7 @@
 | | [Web](https://github.com/KivotosRigStudio/web) | [Android](https://github.com/KivotosRigStudio/android) |
 | --- | --- | --- |
 | 适合 | 在浏览器试动作、编排多人结算、做透明动图 | 在手机上预览已下载的国服或日服演出 |
-| 准备 | 支持 WebGL 2 的浏览器和网络连接 | Android 11 及以上、ARM64。读取游戏资源需 [Shizuku](https://github.com/RikkaApps/Shizuku) |
+| 准备 | 支持 WebGL 2 的浏览器和网络连接 | Android 11 及以上，支持 ARM64 和 x86_64，可选通用包。读取游戏资源需 [Shizuku](https://github.com/RikkaApps/Shizuku) |
 | 第一步 | [打开工作台](https://kivotosrigstudio.github.io/web/)，按 `?` 查看图解 | [先读风险说明](https://github.com/KivotosRigStudio/android)，再安装早期测试版 |
 | 反馈 | [Web Issues](https://github.com/KivotosRigStudio/web/issues) | [Android Issues](https://github.com/KivotosRigStudio/android/issues) |
 
